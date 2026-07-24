@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm ci)",
+      "Bash(npm install)",
+      "Bash(node judge-kit/gate.mjs:*)",
+      "Bash(node judge-kit/dry-run.mjs:*)",
+      "Bash(node judge-kit/leaderboard.mjs:*)",
+      "Bash(node judge-kit/judge-forks.mjs:*)",
+      "Bash(node judge-kit/judge-all.mjs:*)",
+      "Bash(gh auth status)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}

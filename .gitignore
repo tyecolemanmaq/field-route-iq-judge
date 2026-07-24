@@ -1,0 +1,5 @@
+node_modules/
+dist/
+judge-kit/.work/
+judge-kit/leaderboard.html
+*.local
